@@ -1,0 +1,281 @@
+{
+  "query": "How can buildings stay cool without air conditioning?",
+  "status": "candidates_found",
+  "results": [
+    {
+      "rank": 1,
+      "mechanism_name": "thermal energy storage",
+      "scientific_domain": "",
+      "working_principle": "Illustrative adaptation of Heat or cold is stored for use at a different time for urban buildings; proposed under limited budget. Not experimentally validated.",
+      "source": "original_catalogue",
+      "evidence_status": "unverified_original",
+      "similarity": 0.6781,
+      "scientifically_verified": false,
+      "knowledge_graph": {
+        "database_match": true,
+        "mechanism_id": "M000023",
+        "matched_record_count": 1250,
+        "mechanism_record": {
+          "mechanism_id": "M000023",
+          "name": "Thermal energy storage \u2014 urban buildings / baseline",
+          "record_origin": "synthetic_expansion",
+          "data_provenance": "synthetic"
+        },
+        "relationships": {
+          "concepts": [
+            {
+              "concept_id": "C000023",
+              "concept_name": "Thermal energy storage \u2014 urban buildings scenario 1",
+              "definition": "Hypothetical contextualization for urban buildings: Heat or cold is stored for use at a different time. Educational example, not a verified scientific finding.",
+              "record_origin": "synthetic_expansion"
+            }
+          ],
+          "publications": [
+            {
+              "paper_id": "R000023",
+              "title": "SYNTHETIC RESEARCH PLACEHOLDER 000023 \u2014 coastal communities",
+              "doi": null,
+              "evidence_status": "synthetic_placeholder_no_publication_claim",
+              "record_origin": "synthetic_placeholder"
+            }
+          ],
+          "analogies": [
+            {
+              "analogy_id": "A028379",
+              "problem_id": "P028379",
+              "shared_principle": "Frequently requested information is kept near consumers",
+              "evidence_status": "synthetic_unvalidated",
+              "record_origin": "synthetic_expansion"
+            }
+          ],
+          "graph_edges": []
+        },
+        "note": "Representative synthetic record only. Related records may exist under other scenario-specific mechanism IDs. Links are not scientific verification."
+      }
+    },
+    {
+      "rank": 2,
+      "mechanism_name": "stack effect ventilation",
+      "scientific_domain": "",
+      "working_principle": "Illustrative adaptation of Warm air buoyancy creates vertical airflow through openings for urban buildings; proposed under limited budget. Not experimentally validated.",
+      "source": "original_catalogue",
+      "evidence_status": "unverified_original",
+      "similarity": 0.6416,
+      "scientifically_verified": false,
+      "knowledge_graph": {
+        "database_match": true,
+        "mechanism_id": "M000006",
+        "matched_record_count": 1250,
+        "mechanism_record": {
+          "mechanism_id": "M000006",
+          "name": "Stack effect ventilation \u2014 urban buildings / baseline",
+          "record_origin": "synthetic_expansion",
+          "data_provenance": "synthetic"
+        },
+        "relationships": {
+          "concepts": [
+            {
+              "concept_id": "C000006",
+              "concept_name": "Stack effect ventilation \u2014 urban buildings scenario 1",
+              "definition": "Hypothetical contextualization for urban buildings: Warm air buoyancy creates vertical airflow through openings. Educational example, not a verified scientific finding.",
+              "record_origin": "synthetic_expansion"
+            }
+          ],
+          "publications": [
+            {
+              "paper_id": "R000006",
+              "title": "Wettability of Porous Surfaces",
+              "doi": "10.1039/tf9444000546",
+              "evidence_status": "bibliography_verified_abstract_not_imported",
+              "record_origin": "verified_publication_metadata"
+            }
+          ],
+          "analogies": [
+            {
+              "analogy_id": "A037838",
+              "problem_id": "P037838",
+              "shared_principle": "Porous carbon-rich solids retain some dissolved contaminants",
+              "evidence_status": "synthetic_unvalidated",
+              "record_origin": "synthetic_expansion"
+            }
+          ],
+          "graph_edges": []
+        },
+        "note": "Representative synthetic record only. Related records may exist under other scenario-specific mechanism IDs. Links are not scientific verification."
+      }
+    },
+    {
+      "rank": 3,
+      "mechanism_name": "wind catcher ventilation",
+      "scientific_domain": "",
+      "working_principle": "Illustrative adaptation of Elevated inlets and pressure gradients guide outdoor air through occupied spaces for urban buildings; proposed under limited budget. Not experimentally validated.",
+      "source": "original_catalogue",
+      "evidence_status": "unverified_original",
+      "similarity": 0.6134,
+      "scientifically_verified": false,
+      "knowledge_graph": {
+        "database_match": true,
+        "mechanism_id": "M000005",
+        "matched_record_count": 1250,
+        "mechanism_record": {
+          "mechanism_id": "M000005",
+          "name": "Wind catcher ventilation \u2014 urban buildings / baseline",
+          "record_origin": "synthetic_expansion",
+          "data_provenance": "synthetic"
+        },
+        "relationships": {
+          "concepts": [
+            {
+              "concept_id": "C000005",
+              "concept_name": "Wind catcher ventilation \u2014 urban buildings scenario 1",
+              "definition": "Hypothetical contextualization for urban buildings: Elevated inlets and pressure gradients guide outdoor air through occupied spaces. Educational example, not a verified scientific finding.",
+              "record_origin": "synthetic_expansion"
+            }
+          ],
+          "publications": [
+            {
+              "paper_id": "R000005",
+              "title": "Optimal Design of Permeable Fiber Network Structures for Fog Harvesting",
+              "doi": "10.1021/la402409f",
+              "evidence_status": "bibliography_verified_abstract_not_imported",
+              "record_origin": "verified_publication_metadata"
+            }
+          ],
+          "analogies": [
+            {
+              "analogy_id": "A014865",
+              "problem_id": "P014865",
+              "shared_principle": "Local pheromone-like signals coordinate distributed exploration without central control",
+              "evidence_status": "synthetic_unvalidated",
+              "record_origin": "synthetic_expansion"
+            }
+          ],
+          "graph_edges": []
+        },
+        "note": "Representative synthetic record only. Related records may exist under other scenario-specific mechanism IDs. Links are not scientific verification."
+      }
+    },
+    {
+      "rank": 4,
+      "mechanism_name": "thermal mass buffering",
+      "scientific_domain": "",
+      "working_principle": "Illustrative adaptation of High heat capacity delays indoor temperature changes for urban buildings; proposed under limited budget. Not experimentally validated.",
+      "source": "original_catalogue",
+      "evidence_status": "unverified_original",
+      "similarity": 0.5859,
+      "scientifically_verified": false,
+      "knowledge_graph": {
+        "database_match": true,
+        "mechanism_id": "M000007",
+        "matched_record_count": 1250,
+        "mechanism_record": {
+          "mechanism_id": "M000007",
+          "name": "Thermal mass buffering \u2014 urban buildings / baseline",
+          "record_origin": "synthetic_expansion",
+          "data_provenance": "synthetic"
+        },
+        "relationships": {
+          "concepts": [
+            {
+              "concept_id": "C000007",
+              "concept_name": "Thermal mass buffering \u2014 urban buildings scenario 1",
+              "definition": "Hypothetical contextualization for urban buildings: High heat capacity delays indoor temperature changes. Educational example, not a verified scientific finding.",
+              "record_origin": "synthetic_expansion"
+            }
+          ],
+          "publications": [
+            {
+              "paper_id": "R000007",
+              "title": "Characterization and distribution of water-repellent, self-cleaning plant surfaces",
+              "doi": "10.1006/anbo.1997.0400",
+              "evidence_status": "bibliography_verified_abstract_not_imported",
+              "record_origin": "verified_publication_metadata"
+            }
+          ],
+          "analogies": [
+            {
+              "analogy_id": "A010811",
+              "problem_id": "P010811",
+              "shared_principle": "Micro/nanoscale roughness and surface chemistry reduce wetting and particle adhesion",
+              "evidence_status": "synthetic_unvalidated",
+              "record_origin": "synthetic_expansion"
+            }
+          ],
+          "graph_edges": [
+            {
+              "edge_id": "E000007",
+              "source_id": "M000007",
+              "source_type": "mechanism",
+              "target_id": "C000007",
+              "target_type": "concept",
+              "relationship": "RELATED_TO",
+              "record_origin": "synthetic_expansion"
+            },
+            {
+              "edge_id": "E010811",
+              "source_id": "P010811",
+              "source_type": "problem",
+              "target_id": "M000007",
+              "target_type": "mechanism",
+              "relationship": "RELATED_TO",
+              "record_origin": "synthetic_expansion"
+            }
+          ]
+        },
+        "note": "Representative synthetic record only. Related records may exist under other scenario-specific mechanism IDs. Links are not scientific verification."
+      }
+    },
+    {
+      "rank": 5,
+      "mechanism_name": "termite mound airflow",
+      "scientific_domain": "",
+      "working_principle": "Illustrative adaptation of Passive ventilation through interconnected channels and pressure differences for urban buildings; proposed under limited budget. Not experimentally validated.",
+      "source": "original_catalogue",
+      "evidence_status": "unverified_original",
+      "similarity": 0.5741,
+      "scientifically_verified": false,
+      "knowledge_graph": {
+        "database_match": true,
+        "mechanism_id": "M000001",
+        "matched_record_count": 1250,
+        "mechanism_record": {
+          "mechanism_id": "M000001",
+          "name": "Termite mound airflow \u2014 urban buildings / baseline",
+          "record_origin": "synthetic_expansion",
+          "data_provenance": "synthetic"
+        },
+        "relationships": {
+          "concepts": [
+            {
+              "concept_id": "C000001",
+              "concept_name": "Termite mound airflow \u2014 urban buildings scenario 1",
+              "definition": "Hypothetical contextualization for urban buildings: Passive ventilation through interconnected channels and pressure differences. Educational example, not a verified scientific finding.",
+              "record_origin": "synthetic_expansion"
+            }
+          ],
+          "publications": [
+            {
+              "paper_id": "R000001",
+              "title": "Simulation and Optimization Study on the Ventilation Performance of High-Rise Buildings Inspired by the White Termite Mound Chamber Structure",
+              "doi": "10.3390/biomimetics8080607",
+              "evidence_status": "bibliography_verified_abstract_not_imported",
+              "record_origin": "verified_publication_metadata"
+            }
+          ],
+          "analogies": [
+            {
+              "analogy_id": "A022973",
+              "problem_id": "P022973",
+              "shared_principle": "Secondary oscillators absorb energy near a targeted vibration frequency",
+              "evidence_status": "synthetic_unvalidated",
+              "record_origin": "synthetic_expansion"
+            }
+          ],
+          "graph_edges": []
+        },
+        "note": "Representative synthetic record only. Related records may exist under other scenario-specific mechanism IDs. Links are not scientific verification."
+      }
+    }
+  ],
+  "warning": "Experimental graph integration. Synthetic associations and publication metadata are not verified evidence."
+}

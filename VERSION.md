@@ -1,6 +1,6 @@
-# SYNAPSE - 0.1
+# SYNAPSE - 1
 
-Basic React and FastAPI application.
+Raw datasets, preprocessing and data preparation.
 
 This branch is a reconstructed development milestone,
 not an original historical snapshot.

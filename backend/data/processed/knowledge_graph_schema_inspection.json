@@ -1,0 +1,254 @@
+{
+  "analogies": {
+    "row_count": 50000,
+    "columns": [
+      "analogy_id",
+      "problem_id",
+      "source_discipline",
+      "inspiration_discipline",
+      "mechanism_id",
+      "mechanism_name",
+      "shared_principle",
+      "proposed_transfer",
+      "limitations",
+      "relevance_score",
+      "score_basis",
+      "evidence_status",
+      "record_origin",
+      "data_provenance",
+      "source_reference",
+      "generation_method",
+      "template_reference_id"
+    ],
+    "foreign_keys": []
+  },
+  "concepts": {
+    "row_count": 50000,
+    "columns": [
+      "concept_id",
+      "concept_name",
+      "discipline_id",
+      "discipline",
+      "definition",
+      "mechanism_id",
+      "keywords",
+      "record_origin",
+      "data_provenance",
+      "source_reference",
+      "generation_method",
+      "template_reference_id"
+    ],
+    "foreign_keys": []
+  },
+  "constraints": {
+    "row_count": 50000,
+    "columns": [
+      "constraint_id",
+      "problem_id",
+      "constraint_type",
+      "constraint_description",
+      "threshold",
+      "unit",
+      "is_hard_constraint",
+      "verification_status",
+      "record_origin",
+      "data_provenance",
+      "source_reference",
+      "generation_method",
+      "template_reference_id"
+    ],
+    "foreign_keys": []
+  },
+  "evaluations": {
+    "row_count": 50000,
+    "columns": [
+      "evaluation_id",
+      "solution_id",
+      "problem_id",
+      "relevance_0_10",
+      "novelty_0_10",
+      "feasibility_0_10",
+      "impact_0_10",
+      "complexity_0_10",
+      "evidence_0_10",
+      "explanation",
+      "evaluation_status",
+      "evaluation_source",
+      "record_origin",
+      "data_provenance",
+      "source_reference",
+      "generation_method",
+      "template_reference_id"
+    ],
+    "foreign_keys": []
+  },
+  "feedback": {
+    "row_count": 50000,
+    "columns": [
+      "event_id",
+      "user_id",
+      "discovery_id",
+      "solution_id",
+      "event_type",
+      "rating_1_5",
+      "comment",
+      "timestamp_utc",
+      "consent_status",
+      "record_origin",
+      "data_provenance",
+      "source_reference",
+      "generation_method",
+      "template_reference_id"
+    ],
+    "foreign_keys": []
+  },
+  "fusion": {
+    "row_count": 50000,
+    "columns": [
+      "fusion_id",
+      "problem_id",
+      "mechanism_id_1",
+      "mechanism_id_2",
+      "concept_id_1",
+      "concept_id_2",
+      "proposed_innovation",
+      "common_principle",
+      "implementation_options",
+      "advantages",
+      "risks",
+      "validation_status",
+      "record_origin",
+      "data_provenance",
+      "source_reference",
+      "generation_method",
+      "template_reference_id"
+    ],
+    "foreign_keys": []
+  },
+  "graph_relationships": {
+    "row_count": 50000,
+    "columns": [
+      "edge_id",
+      "source_id",
+      "source_type",
+      "target_id",
+      "target_type",
+      "relationship",
+      "explanation",
+      "record_origin",
+      "data_provenance",
+      "source_reference",
+      "generation_method",
+      "template_reference_id"
+    ],
+    "foreign_keys": []
+  },
+  "innovations": {
+    "row_count": 50000,
+    "columns": [
+      "solution_id",
+      "problem_id",
+      "analogy_id",
+      "solution_title",
+      "description",
+      "working_principle",
+      "proposed_components",
+      "implementation_stage",
+      "advantages",
+      "risks",
+      "validation_status",
+      "patent_number",
+      "patent_status",
+      "record_origin",
+      "data_provenance",
+      "source_reference",
+      "generation_method",
+      "template_reference_id"
+    ],
+    "foreign_keys": []
+  },
+  "materials": {
+    "row_count": 50000,
+    "columns": [
+      "material_id",
+      "material_name",
+      "category",
+      "qualitative_properties",
+      "typical_applications",
+      "related_mechanism_ids",
+      "quantitative_properties",
+      "measurement_units",
+      "property_source_url",
+      "verification_status",
+      "record_origin",
+      "data_provenance",
+      "source_reference",
+      "generation_method",
+      "template_reference_id"
+    ],
+    "foreign_keys": []
+  },
+  "mechanisms": {
+    "row_count": 50000,
+    "columns": [
+      "mechanism_id",
+      "name",
+      "discipline_id",
+      "discipline",
+      "working_principle",
+      "keywords",
+      "limitations",
+      "source_status",
+      "record_origin",
+      "data_provenance",
+      "source_reference",
+      "generation_method",
+      "template_reference_id"
+    ],
+    "foreign_keys": []
+  },
+  "problems": {
+    "row_count": 50000,
+    "columns": [
+      "problem_id",
+      "title",
+      "discipline_id",
+      "discipline",
+      "problem_description",
+      "keywords",
+      "root_causes",
+      "desired_outcome",
+      "example_mechanism_ids",
+      "source_type",
+      "record_origin",
+      "data_provenance",
+      "source_reference",
+      "generation_method",
+      "template_reference_id"
+    ],
+    "foreign_keys": []
+  },
+  "publications": {
+    "row_count": 50000,
+    "columns": [
+      "paper_id",
+      "title",
+      "authors",
+      "publication_year",
+      "journal",
+      "doi",
+      "paper_url",
+      "verification_url",
+      "mechanism_id",
+      "abstract",
+      "ai_interpretation",
+      "evidence_status",
+      "record_origin",
+      "data_provenance",
+      "source_reference",
+      "generation_method",
+      "template_reference_id"
+    ],
+    "foreign_keys": []
+  }
+}
