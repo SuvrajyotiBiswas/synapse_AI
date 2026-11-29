@@ -1,6 +1,6 @@
-# SYNAPSE - 4
+# SYNAPSE - 5
 
-Scientific knowledge storage and graph components.
+Multi-provider generative AI components.
 
 This branch is a reconstructed development milestone,
 not an original historical snapshot.
