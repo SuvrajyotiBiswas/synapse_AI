@@ -1,0 +1,61 @@
+# Secrets - never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Python environments and cache
+__pycache__/
+*.py[cod]
+.venv/
+.venv-ai/
+venv/
+.pytest_cache/
+.cache/
+
+# Frontend dependencies and generated builds
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary database files
+*.log
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite3-wal
+*.sqlite3-shm
+*.sqlite3-journal
+
+# Private local vector database
+.chroma/
+
+# Backups and temporary files
+*.bak
+*.backup_*
+*_backup.py
+*_backup_before_*.py
+*_backup_before_*.tsx
+*_before_*.tsx.bak
+frontend_backups/
+deployment_backups/
+
+# Private saved discovery data
+*discoveries.db
+*discoveries.sqlite3
+
+# Additional version repository exclusions
+step*_inspection.txt
+step*_frontend.txt
+*.sqlite-wal
+*.sqlite-shm
