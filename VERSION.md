@@ -1,6 +1,6 @@
-# SYNAPSE - 3
+# SYNAPSE - 4
 
-Embeddings, FAISS indexes and retrieval components.
+Scientific knowledge storage and graph components.
 
 This branch is a reconstructed development milestone,
 not an original historical snapshot.
