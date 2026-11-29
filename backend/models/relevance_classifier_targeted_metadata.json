@@ -1,0 +1,10 @@
+{
+    "model_type": "StandardScaler + LogisticRegression",
+    "training_data": "train_pairs_targeted_corrected.csv",
+    "validation_data": "validation_pairs_corrected.csv",
+    "training_examples": 421,
+    "validation_examples": 89,
+    "validation_accuracy": 0.6404494382022472,
+    "validation_macro_f1": 0.635357405472348,
+    "class_weight": "balanced"
+}

@@ -1,6 +1,6 @@
-# SYNAPSE - 1
+# SYNAPSE - 2
 
-Raw datasets, preprocessing and data preparation.
+Trained models, training data and evaluation.
 
 This branch is a reconstructed development milestone,
 not an original historical snapshot.

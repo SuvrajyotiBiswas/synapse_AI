@@ -1,0 +1,6 @@
+{
+  "threshold_0_1": 0.5799999999999996,
+  "threshold_1_2": 0.6599999999999997,
+  "validation_macro_f1": 0.60582497212932,
+  "validation_accuracy": 0.6067415730337079
+}

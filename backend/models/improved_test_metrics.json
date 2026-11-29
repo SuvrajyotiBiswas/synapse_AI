@@ -1,0 +1,8 @@
+{
+    "model": "relevance_classifier_improved",
+    "accuracy": 0.5333333333333333,
+    "macro_f1": 0.5082981715893108,
+    "test_samples": 90,
+    "label_source": "corrected_review_label",
+    "evaluation_note": "Some test labels have not been manually verified."
+}

@@ -1,0 +1,13 @@
+{
+    "model_type": "StandardScaler + LogisticRegression",
+    "embedding_model": "synapse_similarity_model",
+    "training_data": "train_pairs_corrected.csv",
+    "validation_data": "validation_pairs_corrected.csv",
+    "training_examples": 421,
+    "validation_examples": 89,
+    "class_weight": "balanced",
+    "verified_sample_weight": 1.0,
+    "validation_accuracy": 0.7415730337078652,
+    "validation_macro_f1": 0.7456974949932696,
+    "feature_type": "absolute_difference_product_cosine"
+}

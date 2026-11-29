@@ -1,0 +1,9 @@
+{
+    "model_type": "LogisticRegression",
+    "embedding_model": "synapse_similarity_model",
+    "feature_type": "absolute_difference_product_cosine",
+    "validation_accuracy": 0.651685393258427,
+    "validation_macro_f1": 0.6495726495726496,
+    "verified_sample_weight": 3.0,
+    "unverified_sample_weight": 1.0
+}

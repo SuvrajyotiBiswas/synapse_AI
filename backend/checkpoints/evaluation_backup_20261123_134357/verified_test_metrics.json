@@ -1,0 +1,6 @@
+{
+    "test_samples": 90,
+    "accuracy": 0.5444444444444444,
+    "macro_f1": 0.5243270513947206,
+    "note": "45 reviewed labels; 45 original labels retained"
+}

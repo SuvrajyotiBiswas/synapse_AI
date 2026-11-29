@@ -1,0 +1,6 @@
+{
+    "test_samples": 90,
+    "test_accuracy": 0.8888888888888888,
+    "test_macro_f1": 0.8876567165301625,
+    "device": "cuda"
+}

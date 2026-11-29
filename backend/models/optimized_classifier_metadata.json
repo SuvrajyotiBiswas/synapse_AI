@@ -1,0 +1,15 @@
+{
+    "training_file": "train_pairs_targeted_corrected.csv",
+    "validation_file": "validation_pairs_fully_reviewed.csv",
+    "model_type": "LogisticRegression",
+    "embedding_model": "synapse_similarity_model",
+    "feature_type": "absolute_difference_product_cosine",
+    "best_configuration": {
+        "C": 1.0,
+        "class_weight": null,
+        "verified_weight": 3.0
+    },
+    "validation_accuracy": 0.6067415730337079,
+    "validation_macro_f1": 0.5374310480693459,
+    "test_evaluated": false
+}
