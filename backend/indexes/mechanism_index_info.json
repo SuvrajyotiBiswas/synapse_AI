@@ -1,0 +1,8 @@
+{
+    "dataset": "03_natural_mechanisms.csv",
+    "total_mechanisms": 50000,
+    "embedding_dimension": 384,
+    "embedding_model": "synapse_similarity_model",
+    "normalized": true,
+    "index_type": "dense_embeddings"
+}

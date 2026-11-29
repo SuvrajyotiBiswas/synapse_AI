@@ -1,0 +1,8 @@
+{
+    "total_mechanisms": 60,
+    "embedding_dimension": 384,
+    "model_path": "D:\\Suvra Programming\\synapse\\backend\\models\\synapse_similarity_model",
+    "device": "cuda",
+    "catalogue_type": "experimental_60_mechanisms",
+    "scientific_verification": "incomplete"
+}

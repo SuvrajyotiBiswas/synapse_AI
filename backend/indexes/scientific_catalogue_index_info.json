@@ -1,0 +1,12 @@
+{
+    "total_entries": 120,
+    "embedding_dimension": 384,
+    "device_used": "cuda",
+    "source_counts": {
+        "concepts": 60,
+        "mechanisms": 40,
+        "materials": 20
+    },
+    "model_path": "D:\\Suvra Programming\\synapse\\backend\\models\\synapse_similarity_model",
+    "scientific_verification": "not_verified"
+}

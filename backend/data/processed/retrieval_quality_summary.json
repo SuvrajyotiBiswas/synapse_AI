@@ -1,0 +1,10 @@
+{
+    "reviewed_records": 25,
+    "domains": 5,
+    "mean_precision_at_5": 0.76,
+    "mean_strong_relevance_at_5": 0.36,
+    "mean_reciprocal_rank": 0.85,
+    "relevance_definition": "labels 1 and 2",
+    "strong_relevance_definition": "label 2",
+    "evaluation_type": "small human-reviewed diagnostic"
+}

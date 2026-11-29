@@ -1,6 +1,6 @@
-# SYNAPSE - 2
+# SYNAPSE - 3
 
-Trained models, training data and evaluation.
+Embeddings, FAISS indexes and retrieval components.
 
 This branch is a reconstructed development milestone,
 not an original historical snapshot.
