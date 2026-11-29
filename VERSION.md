@@ -1,6 +1,6 @@
-# SYNAPSE - 5
+# SYNAPSE - 6
 
-Multi-provider generative AI components.
+Complete latest SYNAPSE application.
 
 This branch is a reconstructed development milestone,
 not an original historical snapshot.

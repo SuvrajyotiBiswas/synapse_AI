@@ -53,9 +53,3 @@ deployment_backups/
 # Private saved discovery data
 *discoveries.db
 *discoveries.sqlite3
-
-# Additional version repository exclusions
-step*_inspection.txt
-step*_frontend.txt
-*.sqlite-wal
-*.sqlite-shm
